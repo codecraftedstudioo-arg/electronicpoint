@@ -1,0 +1,296 @@
+{
+  "page": 5,
+  "width": 595.0,
+  "height": 822.0,
+  "text_count": 25,
+  "image_count": 2,
+  "texts": [
+    {
+      "text": "USD 180",
+      "x": 151.2,
+      "y": 116.9,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 225",
+      "x": 324.2,
+      "y": 116.9,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 275",
+      "x": 502.2,
+      "y": 116.9,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 490",
+      "x": 502.2,
+      "y": 242.9,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 420",
+      "x": 334.0,
+      "y": 235.9,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 480",
+      "x": 334.0,
+      "y": 246.3,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 375",
+      "x": 162.2,
+      "y": 236.9,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "—------------",
+      "x": 157.8,
+      "y": 364.9,
+      "w": 43.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 1.060",
+      "x": 157.8,
+      "y": 375.3,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "—------------",
+      "x": 157.8,
+      "y": 385.6,
+      "w": 43.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 195",
+      "x": 156.2,
+      "y": 581.5,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 205",
+      "x": 335.2,
+      "y": 581.5,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 340",
+      "x": 514.2,
+      "y": 581.5,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 430",
+      "x": 514.2,
+      "y": 591.8,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 990",
+      "x": 345.9,
+      "y": 717.5,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 1.000",
+      "x": 345.9,
+      "y": 738.1,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 390",
+      "x": 161.0,
+      "y": 728.5,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 430",
+      "x": 161.0,
+      "y": 755.5,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 510",
+      "x": 161.0,
+      "y": 782.5,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "A57 8+128 5G………….    ",
+      "x": 395.7,
+      "y": 255.1,
+      "w": 107.2,
+      "h": 9.0,
+      "font": "Arial-BoldMT",
+      "size": 9.0,
+      "color": 5855577,
+      "flags": 20
+    },
+    {
+      "text": "USD 425",
+      "x": 503.0,
+      "y": 255.1,
+      "w": 36.5,
+      "h": 9.0,
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "Xiaomi 17 Ultra……… USD 1.390",
+      "x": 407.9,
+      "y": 720.3,
+      "w": 153.8,
+      "h": 10.0,
+      "font": "Arial-BoldMT",
+      "size": 10.0,
+      "color": 5855577,
+      "flags": 20
+    },
+    {
+      "text": " 16+512 5G",
+      "x": 407.9,
+      "y": 732.3,
+      "w": 52.5,
+      "h": 10.0,
+      "font": "Arial-BoldMT",
+      "size": 10.0,
+      "color": 5855577,
+      "flags": 20
+    },
+    {
+      "text": "Xiaomi 17 Ultra……… USD 1.490",
+      "x": 407.9,
+      "y": 747.3,
+      "w": 153.8,
+      "h": 10.0,
+      "font": "Arial-BoldMT",
+      "size": 10.0,
+      "color": 5855577,
+      "flags": 20
+    },
+    {
+      "text": " 16+1TB 5G",
+      "x": 407.9,
+      "y": 759.3,
+      "w": 54.7,
+      "h": 10.0,
+      "font": "Arial-BoldMT",
+      "size": 10.0,
+      "color": 5855577,
+      "flags": 20
+    }
+  ],
+  "images": [
+    {
+      "xref": 42,
+      "width": 1240,
+      "height": 1753
+    },
+    {
+      "xref": 43,
+      "width": 850,
+      "height": 750
+    }
+  ]
+}

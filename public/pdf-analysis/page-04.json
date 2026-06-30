@@ -1,0 +1,115 @@
+{
+  "page": 4,
+  "width": 595.0,
+  "height": 822.0,
+  "text_count": 9,
+  "image_count": 1,
+  "texts": [
+    {
+      "text": "USD 690",
+      "x": 510.2,
+      "y": 112.9,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 730",
+      "x": 510.2,
+      "y": 291.5,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 690",
+      "x": 510.2,
+      "y": 463.8,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 980",
+      "x": 162.1,
+      "y": 752.3,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 1.040",
+      "x": 336.1,
+      "y": 752.3,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 1.200",
+      "x": 519.4,
+      "y": 752.3,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 1.280",
+      "x": 519.4,
+      "y": 762.6,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "S26 12+256 5G ……….…..     ",
+      "x": 53.3,
+      "y": 772.8,
+      "w": 108.2,
+      "h": 8.0,
+      "font": "Arial-BoldMT",
+      "size": 8.0,
+      "color": 5855577,
+      "flags": 20
+    },
+    {
+      "text": "USD 850",
+      "x": 161.5,
+      "y": 772.0,
+      "w": 36.5,
+      "h": 9.0,
+      "font": "ArialMT",
+      "size": 9.0,
+      "color": 5855577,
+      "flags": 4
+    }
+  ],
+  "images": [
+    {
+      "xref": 34,
+      "width": 1240,
+      "height": 1750
+    }
+  ]
+}

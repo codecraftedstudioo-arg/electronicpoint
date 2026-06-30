@@ -1,0 +1,237 @@
+{
+  "startedAt": "2026-06-26T17:30:43.522Z",
+  "finishedAt": "2026-06-26T17:31:19.866Z",
+  "dryRun": false,
+  "referenceProductCount": 44,
+  "localProductCountBefore": 44,
+  "localProductCountAfter": 44,
+  "imported": [],
+  "updated": [],
+  "imagesImported": 0,
+  "failed": [],
+  "skipped": [
+    {
+      "slug": "iphone-14-128gb-84-2w61v",
+      "name": "IPhone 14 128GB 84%",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "iphone-15-pro-128gb-87-17rkz",
+      "name": "iPhone 15 Pro 128GB 87%",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "iphone-15-pro-256gb-1we1h",
+      "name": "iPhone 15 Pro 256GB 86%",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "iphone-16-pro-256gb-90-8hiul",
+      "name": "iPhone 16 Pro 512GB 90%",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "iphone-15-pro-max-512gb-81-ob8n1",
+      "name": "IPhone 15 Pro Max 512GB 81%",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-de-pared-belkin-boostcharge-usb-c-con-pps-25w-carga-rapida-xtp5e",
+      "name": "Cargador de Pared Belkin BoostCharge USB-C con PPS 25W – Carga Rápida",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-de-pared-belkin-boostcharge-dual-usb-c-usb-a-37w-con-pps-7oyr5",
+      "name": "Cargador de Pared Belkin BoostCharge Dual USB-C / USB-A 37W con PPS",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "belkin-boostcharge-dual-pad-cargador-inalambrico-doble-20w-itqpp",
+      "name": "Belkin BoostCharge Dual Pad – Cargador Inalámbrico Doble 20W",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cable-hoco-x59-usb-a-a-lightning-2-4a-trenzado-1m-carga-rapida-iphone-jjcmu",
+      "name": "Cable Hoco X59 USB-A a Lightning 2.4A Trenzado 1m Carga Rápida iPhone",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cable-hoco-x59-usb-c-a-usb-c-60w-trenzado-1m-carga-rapida-3a-134xl",
+      "name": "Cable Hoco X59 USB-C a USB-C 60W Trenzado 1m Carga Rápida 3A",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cable-hoco-x59-usb-c-a-usb-c-60w-trenzado-2m-carga-rapida-3a-k5l16",
+      "name": "Cable Hoco X59 USB-C a USB-C 60W Trenzado 2m Carga Rápida 3A",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cable-belkin-usb-a-a-usb-c-boostcharge-trenzado-1m-14km5",
+      "name": "Cable Belkin USB-A a USB-C BoostCharge Trenzado 1m.",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cable-belkin-usb-c-a-usb-c-100w-trenzado-carga-rapida-pd-2m-1vn27",
+      "name": "Cable Belkin USB-C a USB-C 100W Trenzado Carga Rápida PD 2m",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cable-anker-usb-c-a-usb-c-60w-trenzado-carga-rapida-pd-1-8m-1i1jv",
+      "name": "Cable Anker USB-C a USB-C 60W Trenzado Carga Rápida PD 1.8m.",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cable-reforzado-anker-fast-charging-3m-usb-c-a-usb-c-fbown",
+      "name": "Cable Trenzado ANKER Fast Charging 3M USB-C a USB-C",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-rapido-ldnio-45w-usb-c-usb-a-super-fast-pd-qc-l7doc",
+      "name": "Cargador Rápido LDNIO 45W USB-C + USB-A Super Fast PD QC",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "soporte-automatico-con-carga-inalambrica-15w-para-auto-4h7xv",
+      "name": "Soporte automatico con carga inalámbrica 15W para auto",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "apple-usb-c-60w-cable-cargador-7qxpx",
+      "name": "Apple USB-C 60W 1m cable cargador",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "apple-thunderbolt-4",
+      "name": "Apple Thunderbolt 4",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "apple-20w-usb-c-original",
+      "name": "Apple 20w USB-C (Original)",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cable-de-carga-rapida-magnetica-con-conector-usbc-para-el-apple-watch-1-m-v40ni",
+      "name": "Cable de carga rápida magnética con conector USB‑C para el Apple Watch (1 m)",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "apple-earpods-usb-c-33qwv",
+      "name": "Apple EarPods USB-C",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "apple-usb-c-to-3-5-mm-headphone-jack-adapter",
+      "name": "Apple USB-C to 3.5 mm Headphone Jack Adapter",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "ldnio-33w-fast",
+      "name": "Cargador Rápido LDNIO 33W DUAL USB-A + USB-C con cable C-C",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-rapido-ldnio-20w-usb-c-usb-a-con-cable-c-c-enchufe-arg-akjxn",
+      "name": "Cargador Rápido LDNIO 20W USB-C + USB-A con Cable C-C Enchufe ARG",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-rapido-ldnio-20w-usb-c-usb-a-con-cable-tipo-c-76yz3",
+      "name": "Cargador Rápido LDNIO 20W USB-C + USB-A con Cable Tipo C",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-rapido-ldnio-20w-usb-a-usb-c-xvqys",
+      "name": "Cargador Rápido LDNIO 20W USB-A + USB-C",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "estacion-de-carga-inalambrica-ldnio-5-en-1-70c2e",
+      "name": "Estación de carga inalámbrica LDNIO 5 en 1",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "soporte-ventilacion-hoco-cph01",
+      "name": "SOPORTE VENTILACION HOCO CPH01",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "soporte-magnetico-hoco-ca81",
+      "name": "SOPORTE MAGNETICO HOCO CA81",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "soporte-magnetico-para-laptop-naztech-magbuddy",
+      "name": "Soporte magnetico para laptop naztech magbuddy",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "soporte-magnetico-naztech-magbuddy",
+      "name": "Soporte magnetico naztech magbuddy",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "soporte-de-ventilacion-vent-360-naztech",
+      "name": "Soporte de ventilacion vent 360 naztech",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "soporte-magnetico-hypergear-mag-grip-3-in-1",
+      "name": "Soporte magnetico hypergear mag grip 3-IN-1",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "soporte-ventilacion-magnetico-naztech",
+      "name": "Soporte ventilacion magnetico naztech",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "soporte-de-ventilacion-carga-inalambrica-naztech-maglock",
+      "name": "Soporte de ventilacion carga inalambrica naztech maglock",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "redmi-buds-6-play",
+      "name": "REDMI BUDS 6 PLAY",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "moto-sp106",
+      "name": "MOTO SP106",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "hoco-m97",
+      "name": "HOCO M97",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-anker-triple-puerto-con-cable-usb-c",
+      "name": "CARGADOR ANKER TRIPLE PUERTO CON CABLE USB-C",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-belkin-dual-car-pps",
+      "name": "CARGADOR BELKIN DUAL CAR PPS",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-hoco-z57-usb-c-30w-hoco",
+      "name": "CARGADOR HOCO Z57 USB-C 30W HOCO",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "cargador-ldnio-dual-usb-car-dl-c29",
+      "name": "Cargador Ldnio dual usb car DL-C29",
+      "reason": "Ya sincronizado"
+    },
+    {
+      "slug": "multi-device-fast-charging-anker-prime-20-0000mah-power-bank-200w",
+      "name": "MULTI-DEVICE FAST CHARGING ANKER PRIME 20.0000mAh POWER BANK (200W)",
+      "reason": "Ya sincronizado"
+    }
+  ],
+  "referenceOnlySlugs": [],
+  "localOnlySlugs": [],
+  "synced": true
+}

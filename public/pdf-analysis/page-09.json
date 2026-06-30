@@ -1,0 +1,126 @@
+{
+  "page": 9,
+  "width": 595.0,
+  "height": 822.0,
+  "text_count": 10,
+  "image_count": 1,
+  "texts": [
+    {
+      "text": "USD 1.870",
+      "x": 462.6,
+      "y": 488.7,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    },
+    {
+      "text": "USD 2.020",
+      "x": 462.6,
+      "y": 499.0,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    },
+    {
+      "text": "USD 2.250",
+      "x": 462.6,
+      "y": 509.4,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    },
+    {
+      "text": "USD 2.500",
+      "x": 462.6,
+      "y": 560.6,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    },
+    {
+      "text": "USD 3.300",
+      "x": 462.6,
+      "y": 571.0,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    },
+    {
+      "text": "USD 4.100",
+      "x": 462.6,
+      "y": 621.3,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    },
+    {
+      "text": "USD 3.150",
+      "x": 462.6,
+      "y": 672.6,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    },
+    {
+      "text": "USD 5.100",
+      "x": 462.6,
+      "y": 682.9,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    },
+    {
+      "text": "USD 4.550",
+      "x": 462.6,
+      "y": 734.3,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    },
+    {
+      "text": "USD 5.150",
+      "x": 462.6,
+      "y": 744.6,
+      "w": 42.0,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 16777215,
+      "flags": 4
+    }
+  ],
+  "images": [
+    {
+      "xref": 74,
+      "width": 1240,
+      "height": 1756
+    }
+  ]
+}

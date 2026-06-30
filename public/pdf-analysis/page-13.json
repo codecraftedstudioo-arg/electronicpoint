@@ -1,0 +1,104 @@
+{
+  "page": 13,
+  "width": 595.0,
+  "height": 822.0,
+  "text_count": 8,
+  "image_count": 1,
+  "texts": [
+    {
+      "text": "USD 150",
+      "x": 241.3,
+      "y": 296.6,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 200",
+      "x": 497.1,
+      "y": 296.6,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 440",
+      "x": 51.2,
+      "y": 599.7,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 440",
+      "x": 223.8,
+      "y": 599.7,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 500",
+      "x": 425.2,
+      "y": 599.7,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 340",
+      "x": 49.1,
+      "y": 783.3,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 340",
+      "x": 221.7,
+      "y": 783.3,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    },
+    {
+      "text": "USD 380",
+      "x": 423.1,
+      "y": 783.3,
+      "w": 34.9,
+      "h": 8.6,
+      "font": "ArialMT",
+      "size": 8.6,
+      "color": 5855577,
+      "flags": 4
+    }
+  ],
+  "images": [
+    {
+      "xref": 102,
+      "width": 1240,
+      "height": 1755
+    }
+  ]
+}

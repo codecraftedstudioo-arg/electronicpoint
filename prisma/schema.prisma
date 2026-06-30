@@ -1,0 +1,192 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model AdminUser {
+  id           String    @id @default(cuid())
+  username     String    @unique
+  passwordHash String
+  role         AdminRole @default(SUPER)
+  createdAt    DateTime  @default(now())
+}
+
+enum AdminRole {
+  SUPER
+  EDITOR
+  VIEWER
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  phone        String   @default("")
+  createdAt    DateTime @default(now())
+  orders       Order[]
+}
+
+model Category {
+  id          String     @id @default(cuid())
+  slug        String     @unique
+  title       String
+  description String     @default("")
+  sortOrder   Int        @default(0)
+  parentId    String?
+  parent      Category?  @relation("CategoryTree", fields: [parentId], references: [id], onDelete: SetNull)
+  children    Category[] @relation("CategoryTree")
+  products    Product[]
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+}
+
+model Product {
+  id             String         @id @default(cuid())
+  slug           String         @unique
+  name           String
+  description    String         @default("")
+  specifications String         @default("")
+  price          Int?
+  compareAtPrice Int?
+  discount       Int            @default(0)
+  inStock        Boolean        @default(true)
+  stock          Int            @default(0)
+  freeShipping   Boolean        @default(false)
+  battery        Int?
+  brand          String?
+  featured       Boolean        @default(false)
+  active         Boolean        @default(true)
+  subcategory    String?
+  categoryId     String
+  category       Category       @relation(fields: [categoryId], references: [id])
+  images         ProductImage[]
+  sortOrder      Int            @default(0)
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+
+  @@index([categoryId, active])
+  @@index([featured, active])
+}
+
+model ProductImage {
+  id        String  @id @default(cuid())
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  url       String
+  sortOrder Int     @default(0)
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  PREPARING
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+model Order {
+  id              String      @id @default(cuid())
+  orderNumber     String      @unique
+  status          OrderStatus @default(PENDING)
+  customerName    String
+  customerEmail   String
+  customerPhone   String
+  customerDni     String      @default("")
+  customerAddress String
+  city            String      @default("")
+  province        String      @default("")
+  postalCode      String      @default("")
+  notes           String      @default("")
+  shippingMethod  String      @default("")
+  shippingCost    Int         @default(0)
+  paymentMethod   String      @default("")
+  discount        Int         @default(0)
+  couponCode      String      @default("")
+  couponDiscount  Int         @default(0)
+  paymentReference String     @default("")
+  subtotal        Int
+  total           Int         @default(0)
+  userId          String?
+  user            User?       @relation(fields: [userId], references: [id], onDelete: SetNull)
+  items           OrderItem[]
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+
+  @@index([status])
+}
+
+model OrderItem {
+  id          String @id @default(cuid())
+  orderId     String
+  order       Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productSlug String
+  productName String
+  price       Int
+  quantity    Int
+}
+
+model SiteSettings {
+  id             String @id @default("default")
+  whatsapp       String @default("541160050246")
+  phone          String @default("011 6005-0246")
+  email          String @default("correopoint@gmail.com")
+  address        String @default("Costa Rica 5509, Palermo, CABA")
+  hours          String @default("Lun–Vie 10:00–19:00 · Sáb 10:00–14:00")
+  instagram      String @default("https://instagram.com/electronicpoint.ar")
+  paymentMethods String @default("Efectivo, transferencia, 3 y 6 cuotas sin interés")
+}
+
+model HeroContent {
+  id          String  @id @default("hero")
+  badge       String  @default("Mercado tech en tiempo real")
+  title       String  @default("Conectá con el futuro")
+  titleAccent String  @default("futuro")
+  subtitle    String  @default("Tecnología que transforma tu mundo. iPhones premium al mejor precio en Buenos Aires.")
+  ctaPrimary  String  @default("Ver precios de hoy")
+  ctaPrimaryUrl String @default("/iphone-usados/ver-todos1/")
+  ctaSecondary  String @default("Cotizar mi iPhone")
+  ctaSecondaryUrl String @default("/cotizar/")
+  image         String?
+}
+
+model Banner {
+  id        String  @id @default(cuid())
+  title     String
+  subtitle  String  @default("")
+  image     String?
+  buttonText String?
+  buttonUrl  String?
+  sortOrder Int     @default(0)
+  active    Boolean @default(true)
+}
+
+model ContactInquiry {
+  id          String   @id @default(cuid())
+  name        String
+  email       String
+  phone       String   @default("")
+  subject     String
+  message     String
+  orderNumber String   @default("")
+  read        Boolean  @default(false)
+  createdAt   DateTime @default(now())
+}
+
+model Coupon {
+  id          String    @id @default(cuid())
+  code        String    @unique
+  type        String    @default("percent")
+  value       Int
+  minSubtotal Int       @default(0)
+  active      Boolean   @default(true)
+  expiresAt   DateTime?
+  maxUses     Int?
+  usedCount   Int       @default(0)
+  createdAt   DateTime  @default(now())
+}

@@ -1,0 +1,52 @@
+{
+  "name": "electronic-point-2",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:host": "next dev --hostname 0.0.0.0",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "db:push": "prisma db push",
+    "db:migrate:deploy": "prisma migrate deploy --schema prisma/schema.postgresql.prisma",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:setup": "prisma db push && tsx prisma/seed.ts",
+    "sync:accesorios-prices": "tsx scripts/sync-accesorios-prices.ts",
+    "sync:auriculares": "tsx scripts/sync-auriculares.ts",
+    "sync:descriptions": "tsx scripts/sync-product-descriptions.ts",
+    "sync:cargadores-galleries": "tsx scripts/sync-cargadores-galleries.ts",
+    "sync:accesorios-subcategories": "tsx scripts/sync-accesorios-subcategories.ts",
+    "sync:catalog": "tsx scripts/sync-catalog.ts",
+    "sync:missing-images": "tsx scripts/sync-missing-images.ts",
+    "audit:images": "tsx scripts/audit-product-images.ts",
+    "fix:auriculares": "tsx scripts/fix-auriculares-categories.ts",
+    "migrate:auto": "tsx scripts/migrate-auto-products.ts",
+    "postinstall": "prisma generate"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.2.3",
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.9",
+    "prisma": "^6.19.3",
+    "tailwindcss": "^4",
+    "tsx": "^4.22.4",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,310 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════════════════════
+   DARK THEME (default)
+   ═══════════════════════════════════════════════════════════ */
+:root,
+html.dark {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --ep-bg: #0a0a0a;
+  --ep-section: #111114;
+  --ep-surface: #1a1a1f;
+  --ep-elevated: #141418;
+  --ep-media: #0d0d0f;
+  --ep-hover: #222228;
+  --ep-input: #1a1a1f;
+
+  /* Text */
+  --ep-text: #f4f4f5;
+  --ep-muted: #8b8b96;
+
+  /* Borders & overlays */
+  --ep-border: #2a2a32;
+  --ep-overlay: rgb(0 0 0 / 0.6);
+  --ep-chip: rgb(10 10 10 / 0.78);
+  --ep-chip-text: #c4c4cc;
+
+  /* Accents (shared) */
+  --ep-green: #00c853;
+  --ep-green-bright: #00e676;
+  --ep-red: #ff5252;
+  --ep-on-green: #0a0a0a;
+  --ep-on-red: #ffffff;
+
+  /* Effects */
+  --ep-shadow-card: 0 8px 32px rgb(0 200 83 / 0.08);
+  --ep-shadow-green: 0 0 24px rgb(0 200 83 / 0.25);
+  --ep-shadow-green-hover: 0 0 32px rgb(0 230 118 / 0.35);
+  --ep-shadow-thumb: 0 2px 8px rgb(0 0 0 / 0.35);
+  --ep-decor-opacity: 0.12;
+  --ep-logo-filter: brightness(0) invert(1);
+  --ep-thumb: #f4f4f5;
+
+  /* Premium cards */
+  --ep-card: #1a1a1f;
+  --ep-card-border: #2a2a32;
+  --ep-card-shadow: 0 8px 32px rgb(0 200 83 / 0.08);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   LIGHT THEME
+   ═══════════════════════════════════════════════════════════ */
+html.light {
+  color-scheme: light;
+
+  /* Surfaces — all light, no dark grays */
+  --ep-bg: #ffffff;
+  --ep-section: #f8f9fb;
+  --ep-surface: #ffffff;
+  --ep-elevated: #ffffff;
+  --ep-media: #f3f4f6;
+  --ep-hover: #f0f1f4;
+  --ep-input: #ffffff;
+
+  /* Text */
+  --ep-text: #0a0a0a;
+  --ep-muted: #52525b;
+
+  /* Borders & overlays */
+  --ep-border: #e4e7ec;
+  --ep-overlay: rgb(17 24 39 / 0.35);
+  --ep-chip: rgb(255 255 255 / 0.94);
+  --ep-chip-text: #374151;
+
+  /* Accents (shared) */
+  --ep-green: #00c853;
+  --ep-green-bright: #00a844;
+  --ep-red: #e53935;
+  --ep-on-green: #0a0a0a;
+  --ep-on-red: #ffffff;
+
+  /* Effects */
+  --ep-shadow-card: 0 1px 3px rgb(0 0 0 / 0.06), 0 6px 20px rgb(0 0 0 / 0.05);
+  --ep-shadow-green: 0 2px 12px rgb(0 200 83 / 0.22);
+  --ep-shadow-green-hover: 0 4px 20px rgb(0 200 83 / 0.3);
+  --ep-shadow-thumb: 0 2px 6px rgb(0 0 0 / 0.12);
+  --ep-decor-opacity: 0.06;
+  --ep-logo-filter: none;
+  --ep-thumb: #ffffff;
+
+  /* Premium cards — gris claro, no blanco puro */
+  --ep-card: #f5f5f5;
+  --ep-card-border: #e0e0e0;
+  --ep-card-shadow: 0 2px 8px rgb(0 0 0 / 0.07), 0 10px 32px rgb(0 0 0 / 0.09);
+}
+
+@theme inline {
+  --color-ep-bg: var(--ep-bg);
+  --color-ep-section: var(--ep-section);
+  --color-ep-graphite: var(--ep-section);
+  --color-ep-surface: var(--ep-surface);
+  --color-ep-elevated: var(--ep-elevated);
+  --color-ep-media: var(--ep-media);
+  --color-ep-hover: var(--ep-hover);
+  --color-ep-input: var(--ep-input);
+  --color-ep-border: var(--ep-border);
+  --color-ep-muted: var(--ep-muted);
+  --color-ep-text: var(--ep-text);
+  --color-ep-green: var(--ep-green);
+  --color-ep-green-bright: var(--ep-green-bright);
+  --color-ep-red: var(--ep-red);
+  --color-ep-black: var(--ep-on-green);
+  --color-ep-on-green: var(--ep-on-green);
+  --color-ep-on-red: var(--ep-on-red);
+  --color-ep-overlay: var(--ep-overlay);
+  --color-ep-chip: var(--ep-chip);
+  --color-ep-chip-text: var(--ep-chip-text);
+  --color-ep-thumb: var(--ep-thumb);
+  --color-ep-card: var(--ep-card);
+  --color-ep-card-border: var(--ep-card-border);
+  --font-sans: var(--font-inter);
+
+  /* Navbar — always dark, theme-independent */
+  --color-nav-bg: #0a0a0a;
+  --color-nav-section: #111114;
+  --color-nav-surface: #1a1a1f;
+  --color-nav-elevated: #141418;
+  --color-nav-hover: #222228;
+  --color-nav-border: #2a2a32;
+  --color-nav-text: #f4f4f5;
+  --color-nav-muted: #8b8b96;
+  --color-nav-thumb: #f4f4f5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html.dark,
+html.light {
+  transition:
+    --ep-bg 280ms ease,
+    --ep-section 280ms ease,
+    --ep-surface 280ms ease,
+    --ep-elevated 280ms ease,
+    --ep-media 280ms ease,
+    --ep-hover 280ms ease,
+    --ep-input 280ms ease,
+    --ep-border 280ms ease,
+    --ep-muted 280ms ease,
+    --ep-text 280ms ease,
+    --ep-overlay 280ms ease,
+    --ep-chip 280ms ease,
+    --ep-chip-text 280ms ease;
+}
+
+body {
+  margin: 0;
+  background: var(--ep-bg);
+  color: var(--ep-text);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 280ms ease,
+    color 280ms ease;
+}
+
+.theme-surface {
+  transition:
+    background-color 280ms ease,
+    border-color 280ms ease,
+    color 280ms ease,
+    box-shadow 280ms ease;
+}
+
+.logo-theme {
+  filter: var(--ep-logo-filter);
+  transition: filter 280ms ease;
+}
+
+/* Logo in navbar — source is already white-on-dark, no filter */
+.logo-nav {
+  filter: none;
+}
+
+.shadow-ep-card {
+  box-shadow: var(--ep-shadow-card);
+}
+
+.shadow-ep-card-premium {
+  box-shadow: var(--ep-card-shadow);
+}
+
+.shadow-ep-green {
+  box-shadow: var(--ep-shadow-green);
+}
+
+.shadow-ep-green-hover:hover {
+  box-shadow: var(--ep-shadow-green-hover);
+}
+
+.ep-input {
+  border-radius: 0.5rem;
+  border: 1px solid var(--ep-border);
+  background: var(--ep-input);
+  color: var(--ep-text);
+  transition:
+    background-color 280ms ease,
+    border-color 280ms ease,
+    color 280ms ease;
+}
+
+.ep-input::placeholder {
+  color: var(--ep-muted);
+}
+
+.ep-input:focus {
+  outline: none;
+  border-color: color-mix(in srgb, var(--ep-green) 50%, var(--ep-border));
+}
+
+.ep-decor {
+  opacity: var(--ep-decor-opacity);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--ep-green) 35%, transparent);
+}
+
+@keyframes ticker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes candle-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-ticker {
+  animation: ticker 40s linear infinite;
+}
+
+.animate-fade-up {
+  animation: fade-up 0.6s ease-out both;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 4s ease-in-out infinite;
+}
+
+.animate-candle-float {
+  animation: candle-float 3s ease-in-out infinite;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Tailwind preflight breaks Next.js fill images — scope fix to product cards only */
+.product-card-media img {
+  position: absolute;
+  inset: 0;
+  height: 100% !important;
+  width: 100% !important;
+  max-width: none !important;
+  object-fit: cover;
+  object-position: center;
+}
