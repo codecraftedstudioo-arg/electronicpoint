@@ -26,7 +26,7 @@ export function BrandLogos() {
               href={brand.href}
               title={brand.name}
               aria-label={`Ver productos ${brand.name}`}
-              className="group flex h-[88px] w-[132px] shrink-0 items-center justify-center rounded-2xl border-2 border-ep-green bg-white px-4 py-3 shadow-sm transition-all duration-300 hover:border-ep-green-bright hover:shadow-[0_0_16px_rgb(0_200_83_/_0.25)] sm:h-[94px] sm:w-[148px]"
+              className="group flex h-[88px] w-[132px] shrink-0 items-center justify-center rounded-2xl border-2 border-ep-green bg-white px-4 py-3 shadow-sm transition-all duration-300 hover:border-ep-green-bright hover:shadow-[var(--ep-shadow-accent-glow)] sm:h-[94px] sm:w-[148px]"
             >
               <Image
                 src={brand.image}

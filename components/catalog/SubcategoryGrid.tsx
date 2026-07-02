@@ -20,7 +20,7 @@ export function SubcategoryGrid({
           <Link
             key={sub.slug}
             href={`${basePath}/${sub.slug}/`}
-            className="theme-surface group rounded-xl border border-ep-border bg-ep-surface p-4 shadow-ep-card transition-all hover:border-ep-green/40 hover:shadow-[0_8px_32px_rgb(0_200_83_/_0.08)] sm:p-5"
+            className="theme-surface group rounded-xl border border-ep-border bg-ep-surface p-4 shadow-ep-card transition-all hover:border-ep-green/40 hover:shadow-[var(--ep-shadow-accent-hover)] sm:p-5"
           >
             <p className="font-semibold text-ep-text group-hover:text-ep-green">
               {sub.title}

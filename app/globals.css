@@ -37,6 +37,9 @@ html.dark {
   --ep-shadow-card: 0 8px 32px rgb(0 200 83 / 0.08);
   --ep-shadow-green: 0 0 24px rgb(0 200 83 / 0.25);
   --ep-shadow-green-hover: 0 0 32px rgb(0 230 118 / 0.35);
+  --ep-shadow-accent-hover: 0 8px 32px rgb(0 200 83 / 0.08);
+  --ep-shadow-accent-hover-lg: 0 8px 32px rgb(0 200 83 / 0.12);
+  --ep-shadow-accent-glow: 0 0 16px rgb(0 200 83 / 0.25);
   --ep-shadow-thumb: 0 2px 8px rgb(0 0 0 / 0.35);
   --ep-decor-opacity: 0.12;
   --ep-logo-filter: brightness(0) invert(1);
@@ -73,17 +76,21 @@ html.light {
   --ep-chip: rgb(255 255 255 / 0.94);
   --ep-chip-text: #374151;
 
-  /* Accents (shared) */
-  --ep-green: #00c853;
-  --ep-green-bright: #00a844;
+  /* Accents — blue brand in light mode */
+  --ep-green: #3b82f6;
+  --ep-green-bright: #2563eb;
+  --ep-green-soft: #eff6ff;
   --ep-red: #e53935;
-  --ep-on-green: #0a0a0a;
+  --ep-on-green: #ffffff;
   --ep-on-red: #ffffff;
 
   /* Effects */
   --ep-shadow-card: 0 1px 3px rgb(0 0 0 / 0.06), 0 6px 20px rgb(0 0 0 / 0.05);
-  --ep-shadow-green: 0 2px 12px rgb(0 200 83 / 0.22);
-  --ep-shadow-green-hover: 0 4px 20px rgb(0 200 83 / 0.3);
+  --ep-shadow-green: 0 2px 12px rgb(59 130 246 / 0.22);
+  --ep-shadow-green-hover: 0 4px 20px rgb(37 99 235 / 0.3);
+  --ep-shadow-accent-hover: 0 8px 32px rgb(59 130 246 / 0.08);
+  --ep-shadow-accent-hover-lg: 0 8px 32px rgb(59 130 246 / 0.12);
+  --ep-shadow-accent-glow: 0 0 16px rgb(59 130 246 / 0.25);
   --ep-shadow-thumb: 0 2px 6px rgb(0 0 0 / 0.12);
   --ep-decor-opacity: 0.06;
   --ep-logo-filter: none;
@@ -158,7 +165,9 @@ html.light {
     --ep-text 280ms ease,
     --ep-overlay 280ms ease,
     --ep-chip 280ms ease,
-    --ep-chip-text 280ms ease;
+    --ep-chip-text 280ms ease,
+    --ep-green 280ms ease,
+    --ep-green-bright 280ms ease;
 }
 
 body {
@@ -296,6 +305,12 @@ body {
 }
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
+}
+
+/* Light mode — soft accent backgrounds */
+html.light .bg-ep-green\/5,
+html.light .bg-ep-green\/10 {
+  background-color: var(--ep-green-soft);
 }
 
 /* Tailwind preflight breaks Next.js fill images — scope fix to product cards only */

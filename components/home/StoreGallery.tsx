@@ -49,7 +49,7 @@ export function StoreGallery() {
           <button
             type="button"
             onClick={() => setLightboxOpen(true)}
-            className="group theme-surface relative mx-auto block w-full max-w-5xl overflow-hidden rounded-2xl border border-ep-border bg-ep-surface shadow-ep-card transition-all duration-300 hover:border-ep-green/50 hover:shadow-[0_8px_32px_rgb(0_200_83_/_0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ep-green"
+            className="group theme-surface relative mx-auto block w-full max-w-5xl overflow-hidden rounded-2xl border border-ep-border bg-ep-surface shadow-ep-card transition-all duration-300 hover:border-ep-green/50 hover:shadow-[var(--ep-shadow-accent-hover-lg)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ep-green"
             aria-label={`Ampliar: ${STORE_IMAGE.alt}`}
           >
             <div
